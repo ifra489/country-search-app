@@ -55,7 +55,10 @@ https://restcountries.com/v3.1/name/{countryName}
 ```
 ## 📸 Screenshots
 
-/screenshots/home.png
+<img src="Country.png" alt="Country Explorer Screenshot" width="600" height="500">
+<img src="c1.png" alt="Country " width="600" height="500">
+<img src="c2.png" alt=" Explorer Screenshot" width="600" height="500">
+<img src="c3.png" alt="Country Explorer " width="600" height="500">
 
 ## 🧠 Learning Outcomes
 
