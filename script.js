@@ -29,7 +29,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
   const languages = Object.values(country.languages || {}).join(",");
   const continents = Object.values(country.continents || {}).join(",");
-  const timezones = Object.values(country.timezones || {}).join(",");
+  const timezones = Object.values(country.timezones || {});
   const status = (country.status || {})
   //HTML dynamically insert karna
   resultdiv.innerHTML = 

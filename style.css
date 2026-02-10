@@ -6,7 +6,7 @@
 }
 
 body {
-  background: linear-gradient(135deg, #5fa51e 0%, #334711 100%);
+  background: linear-gradient(135deg, #191736 0%, #3e2be7 100%);
   min-height: 100vh;
   display: flex;
   justify-content: center;
@@ -61,7 +61,7 @@ input:focus {
 
 button {
   padding: 12px 25px;
-  background: #436d14;
+  background: #0e144b;
   border: none;
   border-radius: 10px;
   color: white;
@@ -71,7 +71,7 @@ button {
 }
 
 button:hover {
-  background: #764ba2;
+  background: #110070;
   transform: translateY(-2px);
 }
 
@@ -111,6 +111,9 @@ button:hover {
 
 .info-item p {
   color: #636e72;
+  overflow-wrap: break-word;
+  word-wrap: break-word;
+  white-space: normal;
 }
 
 .hidden {
